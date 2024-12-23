@@ -1,4 +1,3 @@
-const mobileWallpapersData = require('./components/AiTools/MobileWallpapers/mobileWallpapersData.json')
 
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
